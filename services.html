@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services | Gaming Universe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <div class="logo">GamingUniverse</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="popular.html">Popular Games</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a class="active" href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <form class="site-search" id="siteSearch" role="search">
+          <label class="visually-hidden" for="siteSearchInput">Search the website</label>
+          <input id="siteSearchInput" type="search" placeholder="Search..." autocomplete="off" />
+          <button type="submit">Search</button>
+          <div class="search-results" id="searchResults" role="status" aria-live="polite" hidden></div>
+        </form>
+        <button class="login-open" id="loginOpen" type="button" aria-haspopup="dialog" aria-controls="loginDialog">Login</button>
+        <button class="settings-toggle" id="settingsToggle" type="button" aria-expanded="false">Settings</button>
+      </nav>
+    </header>
+    <dialog class="login-dialog" id="loginDialog" aria-labelledby="loginTitle">
+      <div class="login-header">
+        <h2 id="loginTitle">Login</h2>
+        <button class="login-close" id="loginClose" type="button" aria-label="Close login">×</button>
+      </div>
+      <p class="login-notice">This demo form is not connected to an account service. Your details will not be sent or saved.</p>
+      <form id="loginForm">
+        <label for="loginEmail">Email</label>
+        <input id="loginEmail" name="email" type="email" autocomplete="username" required />
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" name="password" type="password" autocomplete="current-password" required />
+        <button class="btn" type="submit">Log in</button>
+        <p class="login-status" id="loginStatus" role="status" aria-live="polite"></p>
+      </form>
+    </dialog>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Gaming Services</h2>
+            <p>Support for players, creators and communities who want to level up their experience.</p>
+          </div>
+
+          <div class="service-list">
+            <article class="service">
+              <span class="meta">Performance</span>
+              <h3>Setup Optimization</h3>
+              <p>Improve your hardware and display setup for smoother play and better visuals.</p>
+            </article>
+
+            <article class="service">
+              <span class="meta">Design</span>
+              <h3>Content Creation</h3>
+              <p>Build standout visuals, streaming tools and branded assets for your gaming presence.</p>
+            </article>
+
+            <article class="service">
+              <span class="meta">Community</span>
+              <h3>Event Planning</h3>
+              <p>Organise tournaments, watch parties and player meetups with a strong community experience.</p>
+            </article>
+
+            <article class="service">
+              <span class="meta">Strategy</span>
+              <h3>Growth Coaching</h3>
+              <p>Learn how to build a better gaming routine, improve performance and enjoy the culture more deeply.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Popular Games</h2>
+            <p>Explore some fan-favourite games. Click a picture to visit the game's official website.</p>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <a href="https://www.minecraft.net/" target="_blank" rel="noopener noreferrer">
+                <img src="../../OIP%20(1).webp" alt="Minecraft" />
+              </a>
+              <div class="card-body">
+                <h3>Minecraft</h3>
+                <p>Build, explore and create in a world of blocks.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <a href="https://www.fortnite.com/" target="_blank" rel="noopener noreferrer">
+                <img src="../../fortnite-blitz-royale-1920x1080-9946411a3a9f.jpg" alt="Fortnite" />
+              </a>
+              <div class="card-body">
+                <h3>Fortnite</h3>
+                <p>Team up, compete and experience ever-changing events.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <a href="https://www.counter-strike.net/cs2" target="_blank" rel="noopener noreferrer">
+                <img src="../../OIP%20(2).webp" alt="Counter-Strike 2" />
+              </a>
+              <div class="card-body">
+                <h3>Counter-Strike 2</h3>
+                <p>Compete in tactical matches that reward teamwork and precision.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">
+                <img src="https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&amp;imdensity=1&amp;imwidth=900" alt="Grand Theft Auto VI official artwork" />
+              </a>
+              <div class="card-body">
+                <h3>Grand Theft Auto VI</h3>
+                <p>Discover the next Grand Theft Auto adventure.</p>
+              </div>
+            </article>
+          </div>
+
+          <p class="section-heading">
+            <a class="btn" href="popular.html">View all popular games</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="logo">GamingUniverse</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <p>© <span id="year"></span> Gaming Universe. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <aside class="settings-panel" id="settingsPanel" aria-hidden="true">
+      <div class="settings-header">
+        <h3>Website Settings</h3>
+        <button class="settings-close" id="settingsClose" type="button" aria-label="Close settings">Close</button>
+      </div>
+
+      <div class="settings-form">
+        <div class="setting-row">
+          <label for="themeSelect">Theme</label>
+          <select id="themeSelect">
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <label for="accentSelect">Accent</label>
+          <select id="accentSelect">
+            <option value="cyan">Cyan</option>
+            <option value="purple">Purple</option>
+            <option value="green">Green</option>
+            <option value="orange">Orange</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <label for="fontSizeRange">Text size</label>
+          <input id="fontSizeRange" type="range" min="0.9" max="1.2" step="0.05" value="1" />
+        </div>
+
+        <div class="setting-row toggle-row">
+          <label for="motionToggle">Reduce motion</label>
+          <input id="motionToggle" type="checkbox" />
+        </div>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>

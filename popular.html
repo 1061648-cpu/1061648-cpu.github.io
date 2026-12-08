@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Popular Games | Gaming Universe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <div class="logo">GamingUniverse</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a class="active" href="popular.html">Popular Games</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <form class="site-search" id="siteSearch" role="search">
+          <label class="visually-hidden" for="siteSearchInput">Search the website</label>
+          <input id="siteSearchInput" type="search" placeholder="Search..." autocomplete="off" />
+          <button type="submit">Search</button>
+          <div class="search-results" id="searchResults" role="status" aria-live="polite" hidden></div>
+        </form>
+        <button class="login-open" id="loginOpen" type="button" aria-haspopup="dialog" aria-controls="loginDialog">Login</button>
+        <button class="settings-toggle" id="settingsToggle" type="button" aria-expanded="false">Settings</button>
+      </nav>
+    </header>
+    <dialog class="login-dialog" id="loginDialog" aria-labelledby="loginTitle">
+      <div class="login-header">
+        <h2 id="loginTitle">Login</h2>
+        <button class="login-close" id="loginClose" type="button" aria-label="Close login">×</button>
+      </div>
+      <p class="login-notice">This demo form is not connected to an account service. Your details will not be sent or saved.</p>
+      <form id="loginForm">
+        <label for="loginEmail">Email</label>
+        <input id="loginEmail" name="email" type="email" autocomplete="username" required />
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" name="password" type="password" autocomplete="current-password" required />
+        <button class="btn" type="submit">Log in</button>
+        <p class="login-status" id="loginStatus" role="status" aria-live="polite"></p>
+      </form>
+    </dialog>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Popular Games</h2>
+            <p>Discover the titles dominating tournaments, streams and fan communities around the world.</p>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <a href="https://www.minecraft.net/" target="_blank" rel="noopener noreferrer">
+                <img src="../../OIP%20(1).webp" alt="Minecraft" />
+              </a>
+              <div class="card-body">
+                <h3>Minecraft</h3>
+                <p>Creative sandbox adventure with endless exploration and building.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <a href="https://www.fortnite.com/" target="_blank" rel="noopener noreferrer">
+                <img src="../../fortnite-blitz-royale-1920x1080-9946411a3a9f.jpg" alt="Fortnite" />
+              </a>
+              <div class="card-body">
+                <h3>Fortnite</h3>
+                <p>Battle royale action with live events and social experiences.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <a href="https://www.counter-strike.net/cs2" target="_blank" rel="noopener noreferrer">
+                <img src="../../OIP%20(2).webp" alt="Counter-Strike 2" />
+              </a>
+              <div class="card-body">
+                <h3>Counter-Strike 2</h3>
+                <p>Competitive tactical shooter built around precision and teamwork.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">
+                <img src="https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&amp;imdensity=1&amp;imwidth=900" alt="Grand Theft Auto VI official artwork" />
+              </a>
+              <div class="card-body">
+                <h3>GTA VI</h3>
+                <p>Open-world chaos, character-driven stories and immersive action.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <a href="https://playvalorant.com/" target="_blank" rel="noopener noreferrer">
+                <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=900&q=80" alt="Valorant" />
+              </a>
+              <div class="card-body">
+                <h3>Valorant</h3>
+                <p>Competitive tactical shooter built around precision and teamwork.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <a href="https://www.ea.com/games/ea-sports-fc/fc-26" target="_blank" rel="noopener noreferrer">
+                <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=900&q=80" alt="EA FC 26" />
+              </a>
+              <div class="card-body">
+                <h3>EA FC 26</h3>
+                <p>Football sim with realistic gameplay, clubs and global vibes.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>More from the Epic Games Store</h2>
+            <p>Explore these games on the Epic Games Store.</p>
+          </div>
+
+          <div class="grid">
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Fortnite" target="_blank" rel="noopener noreferrer"><img src="../../fortnite-blitz-royale-1920x1080-9946411a3a9f.jpg" alt="Fortnite artwork" loading="lazy" /></a><div class="card-body"><h3>Fortnite</h3><p>Battle royale, creative worlds and live events.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Fortnite" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Rocket%20League" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/252950/header.jpg" alt="Rocket League artwork" loading="lazy" /></a><div class="card-body"><h3>Rocket League</h3><p>High-speed car soccer with competitive online play.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Rocket%20League" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Fall%20Guys" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1097150/header.jpg" alt="Fall Guys artwork" loading="lazy" /></a><div class="card-body"><h3>Fall Guys</h3><p>Race through colorful obstacle courses with friends.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Fall%20Guys" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Genshin%20Impact" target="_blank" rel="noopener noreferrer"><img src="https://upload-static.hoyoverse.com/hk4e/upload/fb/common.jpg" alt="Genshin Impact artwork" loading="lazy" /></a><div class="card-body"><h3>Genshin Impact</h3><p>Explore a vast fantasy world in this action RPG.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Genshin%20Impact" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Honkai%3A%20Star%20Rail" target="_blank" rel="noopener noreferrer"><img src="https://fastcdn.hoyoverse.com/mi18n/hkrpg_global/m20261014hy1hr30em8/upload/2ec5d303c81b22595b93ec5be47deec6_303728547429006971.png" alt="Honkai: Star Rail artwork" loading="lazy" /></a><div class="card-body"><h3>Honkai: Star Rail</h3><p>Travel between worlds in a story-driven space fantasy.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Honkai%3A%20Star%20Rail" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Zenless%20Zone%20Zero" target="_blank" rel="noopener noreferrer"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/b7b46c035e69ba29a985ce55505631f8e6964b9b/capsule_231x87_alt_assets_2.jpg?t=1792533213" alt="Zenless Zone Zero artwork" loading="lazy" /></a><div class="card-body"><h3>Zenless Zone Zero</h3><p>Take on fast-paced action missions in New Eridu.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Zenless%20Zone%20Zero" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Wuthering%20Waves" target="_blank" rel="noopener noreferrer"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/dfc00b5174879d03f6c8ec508d9360a66d5729a5/capsule_231x87.jpg?t=1794439536" alt="Wuthering Waves artwork" loading="lazy" /></a><div class="card-body"><h3>Wuthering Waves</h3><p>Explore an open world and battle powerful creatures.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Wuthering%20Waves" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Infinity%20Nikki" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/3164330/header.jpg" alt="Infinity Nikki artwork" loading="lazy" /></a><div class="card-body"><h3>Infinity Nikki</h3><p>Discover a whimsical world of fashion and adventure.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Infinity%20Nikki" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Warframe" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/230410/header.jpg" alt="Warframe artwork" loading="lazy" /></a><div class="card-body"><h3>Warframe</h3><p>Team up for cooperative missions in a sci-fi universe.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Warframe" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Destiny%202" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1085660/header.jpg" alt="Destiny 2 artwork" loading="lazy" /></a><div class="card-body"><h3>Destiny 2</h3><p>Fight across the solar system in this action MMO.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Destiny%202" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=The%20Sims%204" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1222670/header.jpg" alt="The Sims 4 artwork" loading="lazy" /></a><div class="card-body"><h3>The Sims 4</h3><p>Create characters, build homes and shape their stories.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=The%20Sims%204" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Dead%20by%20Daylight" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/381210/header.jpg" alt="Dead by Daylight artwork" loading="lazy" /></a><div class="card-body"><h3>Dead by Daylight</h3><p>Survive a tense multiplayer game of cat and mouse.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Dead%20by%20Daylight" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Alan%20Wake%202" target="_blank" rel="noopener noreferrer"><img src="https://www.alanwake.com/wp-content/uploads/2023/05/aw2-standard.png" alt="Alan Wake 2 artwork" loading="lazy" /></a><div class="card-body"><h3>Alan Wake 2</h3><p>Uncover a chilling mystery in this cinematic survival horror.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Alan%20Wake%202" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Hogwarts%20Legacy" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/990080/header.jpg" alt="Hogwarts Legacy artwork" loading="lazy" /></a><div class="card-body"><h3>Hogwarts Legacy</h3><p>Explore the wizarding world in an open-world adventure.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Hogwarts%20Legacy" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Grand%20Theft%20Auto%20V%20Enhanced" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/3240220/header.jpg" alt="Grand Theft Auto V Enhanced artwork" loading="lazy" /></a><div class="card-body"><h3>Grand Theft Auto V Enhanced</h3><p>Explore Los Santos in a sprawling open-world action game.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Grand%20Theft%20Auto%20V%20Enhanced" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Red%20Dead%20Redemption%202" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg" alt="Red Dead Redemption 2 artwork" loading="lazy" /></a><div class="card-body"><h3>Red Dead Redemption 2</h3><p>Ride through a richly detailed story set in the American West.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Red%20Dead%20Redemption%202" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Borderlands%203" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/397540/header.jpg" alt="Borderlands 3 artwork" loading="lazy" /></a><div class="card-body"><h3>Borderlands 3</h3><p>Take on bandits and bosses in a chaotic looter-shooter.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Borderlands%203" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Among%20Us" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/945360/header.jpg" alt="Among Us artwork" loading="lazy" /></a><div class="card-body"><h3>Among Us</h3><p>Work together—or deceive your crew—in this social deduction game.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Among%20Us" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Control%20Ultimate%20Edition" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/870780/header.jpg" alt="Control Ultimate Edition artwork" loading="lazy" /></a><div class="card-body"><h3>Control Ultimate Edition</h3><p>Use supernatural abilities to investigate a shifting building.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Control%20Ultimate%20Edition" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+            <article class="card"><a href="https://store.epicgames.com/en-US/browse?q=Sifu" target="_blank" rel="noopener noreferrer"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2138710/header.jpg" alt="Sifu artwork" loading="lazy" /></a><div class="card-body"><h3>Sifu</h3><p>Master close-quarters martial arts in a challenging action game.</p><a class="btn" href="https://store.epicgames.com/en-US/browse?q=Sifu" target="_blank" rel="noopener noreferrer">Find on Epic Games Store</a></div></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="logo">GamingUniverse</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <p>© <span id="year"></span> Gaming Universe. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <aside class="settings-panel" id="settingsPanel" aria-hidden="true">
+      <div class="settings-header">
+        <h3>Website Settings</h3>
+        <button class="settings-close" id="settingsClose" type="button" aria-label="Close settings">Close</button>
+      </div>
+
+      <div class="settings-form">
+        <div class="setting-row">
+          <label for="themeSelect">Theme</label>
+          <select id="themeSelect">
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <label for="accentSelect">Accent</label>
+          <select id="accentSelect">
+            <option value="cyan">Cyan</option>
+            <option value="purple">Purple</option>
+            <option value="green">Green</option>
+            <option value="orange">Orange</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <label for="fontSizeRange">Text size</label>
+          <input id="fontSizeRange" type="range" min="0.9" max="1.2" step="0.05" value="1" />
+        </div>
+
+        <div class="setting-row toggle-row">
+          <label for="motionToggle">Reduce motion</label>
+          <input id="motionToggle" type="checkbox" />
+        </div>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>

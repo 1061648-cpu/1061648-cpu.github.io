@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | Gaming Universe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <div class="logo">GamingUniverse</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="active" href="gallery.html">Gallery</a></li>
+          <li><a href="popular.html">Popular Games</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <form class="site-search" id="siteSearch" role="search">
+          <label class="visually-hidden" for="siteSearchInput">Search the website</label>
+          <input id="siteSearchInput" type="search" placeholder="Search..." autocomplete="off" />
+          <button type="submit">Search</button>
+          <div class="search-results" id="searchResults" role="status" aria-live="polite" hidden></div>
+        </form>
+        <button class="login-open" id="loginOpen" type="button" aria-haspopup="dialog" aria-controls="loginDialog">Login</button>
+        <button class="settings-toggle" id="settingsToggle" type="button" aria-expanded="false">Settings</button>
+      </nav>
+    </header>
+    <dialog class="login-dialog" id="loginDialog" aria-labelledby="loginTitle">
+      <div class="login-header">
+        <h2 id="loginTitle">Login</h2>
+        <button class="login-close" id="loginClose" type="button" aria-label="Close login">×</button>
+      </div>
+      <p class="login-notice">This demo form is not connected to an account service. Your details will not be sent or saved.</p>
+      <form id="loginForm">
+        <label for="loginEmail">Email</label>
+        <input id="loginEmail" name="email" type="email" autocomplete="username" required />
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" name="password" type="password" autocomplete="current-password" required />
+        <button class="btn" type="submit">Log in</button>
+        <p class="login-status" id="loginStatus" role="status" aria-live="polite"></p>
+      </form>
+    </dialog>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Game Gallery</h2>
+            <p>Browse the moments, worlds and experiences that define the gaming community.</p>
+          </div>
+
+          <div class="grid">
+            <article class="card gallery-card">
+              <a href="https://www.fortnite.com/" target="_blank" rel="noopener noreferrer">
+                <img src="../../fortnite-blitz-royale-1920x1080-9946411a3a9f.jpg" alt="Fortnite battle arena" />
+              </a>
+              <div class="card-body">
+                <h3>Fortnite</h3>
+                <p>High-energy competition and motion-packed action.</p>
+              </div>
+            </article>
+
+            <article class="card gallery-card">
+              <a href="https://www.minecraft.net/" target="_blank" rel="noopener noreferrer">
+                <img src="../../OIP%20(1).webp" alt="Minecraft creative world" />
+              </a>
+              <div class="card-body">
+                <h3>Minecraft</h3>
+                <p>Build, design and explore endless virtual landscapes.</p>
+              </div>
+            </article>
+
+            <article class="card gallery-card">
+              <a href="https://forza.net/horizon" target="_blank" rel="noopener noreferrer">
+                <img src="../../OIP.webp" alt="Forza Horizon 6 racing" />
+              </a>
+              <div class="card-body">
+                <h3>Forza Horizon</h3>
+                <p>Open roads, fast cars and a world built for exploration.</p>
+              </div>
+            </article>
+
+            <article class="card gallery-card">
+              <a href="https://www.counter-strike.net/cs2" target="_blank" rel="noopener noreferrer">
+                <img src="../../OIP%20(2).webp" alt="Counter-Strike 2" />
+              </a>
+              <div class="card-body">
+                <h3>Counter-Strike 2</h3>
+                <p>Precision, strategy and teamwork in competitive play.</p>
+              </div>
+            </article>
+
+            <article class="card gallery-card">
+              <a href="https://www.ubisoft.com/en-us/game/the-crew/motorfest" target="_blank" rel="noopener noreferrer">
+                <img src="../../wallpapersden.com_the-crew-motorfest-hd-gaming_1920x1080.jpg" alt="The Crew Motorfest" />
+              </a>
+              <div class="card-body">
+                <h3>The Crew Motorfest</h3>
+                <p>Discover scenic routes and high-speed racing challenges.</p>
+              </div>
+            </article>
+
+            <article class="card gallery-card">
+              <a href="https://www.fortnite.com/" target="_blank" rel="noopener noreferrer">
+                <img src="../../fortnite-blitz-royale-1920x1080-9946411a3a9f.jpg" alt="Fortnite action" />
+              </a>
+              <div class="card-body">
+                <h3>Fortnite</h3>
+                <p>Epic wins, dramatic drops and unforgettable moments.</p>
+              </div>
+            </article>
+
+            <article class="card gallery-card video-card">
+              <iframe
+                src="https://www.youtube.com/embed/ctd7HwxpbTg?si=HZnYRklI6wwcdkct"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+              <div class="card-body">
+                <h3>Featured Video</h3>
+                <p>Watch this video from the Gaming Universe gallery.</p>
+                <a class="btn" href="https://www.youtube.com/watch?v=ctd7HwxpbTg" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+              </div>
+            </article>
+
+            <article class="card gallery-card video-card">
+              <video controls preload="metadata" poster="../../OIP%20(1).webp">
+                <source src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4" type="video/mp4" />
+              </video>
+              <div class="card-body">
+                <h3>Minecraft</h3>
+                <p>Fast-paced action and tense team play in a neon-lit arena.</p>
+                <a class="btn" href="https://www.minecraft.net/" target="_blank" rel="noopener noreferrer">Visit Minecraft</a>
+              </div>
+            </article>
+
+            <article class="card gallery-card video-card">
+              <video controls preload="metadata" poster="../../fortnite-blitz-royale-1920x1080-9946411a3a9f.jpg">
+                <source src="https://samplelib.com/lib/preview/mp4/sample-10s.mp4" type="video/mp4" />
+              </video>
+              <div class="card-body">
+                <h3>Fortnite</h3>
+                <p>High-speed gameplay with dynamic obstacles and intense finishes.</p>
+                <a class="btn" href="https://www.fortnite.com/" target="_blank" rel="noopener noreferrer">Visit Fortnite</a>
+              </div>
+            </article>
+
+            <article class="card gallery-card video-card">
+              <video controls preload="metadata" poster="../../OIP.webp">
+                <source src="https://samplelib.com/lib/preview/mp4/sample-15s.mp4" type="video/mp4" />
+              </video>
+              <div class="card-body">
+                <h3>Forza Horizon</h3>
+                <p>See the skill, precision and energy behind top-level competition.</p>
+                <a class="btn" href="https://forza.net/horizon" target="_blank" rel="noopener noreferrer">Visit Forza Horizon</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="logo">GamingUniverse</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="popular.html">Popular Games</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <p>© <span id="year"></span> Gaming Universe. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <aside class="settings-panel" id="settingsPanel" aria-hidden="true">
+      <div class="settings-header">
+        <h3>Website Settings</h3>
+        <button class="settings-close" id="settingsClose" type="button" aria-label="Close settings">Close</button>
+      </div>
+
+      <div class="settings-form">
+        <div class="setting-row">
+          <label for="themeSelect">Theme</label>
+          <select id="themeSelect">
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <label for="accentSelect">Accent</label>
+          <select id="accentSelect">
+            <option value="cyan">Cyan</option>
+            <option value="purple">Purple</option>
+            <option value="green">Green</option>
+            <option value="orange">Orange</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <label for="fontSizeRange">Text size</label>
+          <input id="fontSizeRange" type="range" min="0.9" max="1.2" step="0.05" value="1" />
+        </div>
+
+        <div class="setting-row toggle-row">
+          <label for="motionToggle">Reduce motion</label>
+          <input id="motionToggle" type="checkbox" />
+        </div>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>

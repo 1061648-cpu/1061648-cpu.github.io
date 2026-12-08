@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News | Gaming Universe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <div class="logo">GamingUniverse</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="popular.html">Popular Games</a></li>
+          <li><a class="active" href="news.html">News</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <form class="site-search" id="siteSearch" role="search">
+          <label class="visually-hidden" for="siteSearchInput">Search the website</label>
+          <input id="siteSearchInput" type="search" placeholder="Search..." autocomplete="off" />
+          <button type="submit">Search</button>
+          <div class="search-results" id="searchResults" role="status" aria-live="polite" hidden></div>
+        </form>
+        <button class="login-open" id="loginOpen" type="button" aria-haspopup="dialog" aria-controls="loginDialog">Login</button>
+        <button class="settings-toggle" id="settingsToggle" type="button" aria-expanded="false">Settings</button>
+      </nav>
+    </header>
+    <dialog class="login-dialog" id="loginDialog" aria-labelledby="loginTitle">
+      <div class="login-header">
+        <h2 id="loginTitle">Login</h2>
+        <button class="login-close" id="loginClose" type="button" aria-label="Close login">×</button>
+      </div>
+      <p class="login-notice">This demo form is not connected to an account service. Your details will not be sent or saved.</p>
+      <form id="loginForm">
+        <label for="loginEmail">Email</label>
+        <input id="loginEmail" name="email" type="email" autocomplete="username" required />
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" name="password" type="password" autocomplete="current-password" required />
+        <button class="btn" type="submit">Log in</button>
+        <p class="login-status" id="loginStatus" role="status" aria-live="polite"></p>
+      </form>
+    </dialog>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Latest Gaming News</h2>
+            <p>Catch up on announcements, major launches and the trends shaping the gaming world.</p>
+          </div>
+
+          <div class="news-list">
+            <article class="news-item">
+              <span class="meta">Industry</span>
+              <h3>New game releases announced for 2026</h3>
+              <p>Developers are unveiling ambitious projects with more immersive worlds, smarter AI and bigger online communities.</p>
+            </article>
+
+            <article class="news-item">
+              <span class="meta">Graphics</span>
+              <h3>Fortnite receives a major graphics update</h3>
+              <p>The visual overhaul brings sharper details, brighter lighting and better performance across platforms.</p>
+            </article>
+
+            <article class="news-item">
+              <span class="meta">Expansion</span>
+              <h3>Minecraft welcomes a new expansion pack</h3>
+              <p>Players can explore newly added biomes, creatures and crafting systems in a fresh adventure.</p>
+            </article>
+
+            <article class="news-item">
+              <span class="meta">Esports</span>
+              <h3>Major tournament prize pool grows again</h3>
+              <p>Competitive gaming continues to expand as fans watch global events and rising stars compete for prestige.</p>
+            </article>
+
+            <article class="news-item">
+              <span class="meta">Hardware</span>
+              <h3>New gaming monitors target smoother competitive play</h3>
+              <p>High refresh rates and improved response times are making gameplay more fluid and precise than ever before.</p>
+            </article>
+
+            <article class="news-item">
+              <span class="meta">Community</span>
+              <h3>Creators launch community challenges across platforms</h3>
+              <p>Players are organising co-op campaigns, speedrun events and custom map competitions to celebrate creativity.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div class="logo">GamingUniverse</div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <p>© <span id="year"></span> Gaming Universe. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <aside class="settings-panel" id="settingsPanel" aria-hidden="true">
+      <div class="settings-header">
+        <h3>Website Settings</h3>
+        <button class="settings-close" id="settingsClose" type="button" aria-label="Close settings">Close</button>
+      </div>
+
+      <div class="settings-form">
+        <div class="setting-row">
+          <label for="themeSelect">Theme</label>
+          <select id="themeSelect">
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <label for="accentSelect">Accent</label>
+          <select id="accentSelect">
+            <option value="cyan">Cyan</option>
+            <option value="purple">Purple</option>
+            <option value="green">Green</option>
+            <option value="orange">Orange</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <label for="fontSizeRange">Text size</label>
+          <input id="fontSizeRange" type="range" min="0.9" max="1.2" step="0.05" value="1" />
+        </div>
+
+        <div class="setting-row toggle-row">
+          <label for="motionToggle">Reduce motion</label>
+          <input id="motionToggle" type="checkbox" />
+        </div>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>

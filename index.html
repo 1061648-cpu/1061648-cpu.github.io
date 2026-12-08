@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gaming Universe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <div class="logo">GamingUniverse</div>
+        <ul class="nav-links">
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="popular.html">Popular Games</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <form class="site-search" id="siteSearch" role="search">
+          <label class="visually-hidden" for="siteSearchInput">Search the website</label>
+          <input id="siteSearchInput" type="search" placeholder="Search..." autocomplete="off" />
+          <button type="submit">Search</button>
+          <div class="search-results" id="searchResults" role="status" aria-live="polite" hidden></div>
+        </form>
+        <button class="login-open" id="loginOpen" type="button" aria-haspopup="dialog" aria-controls="loginDialog">Login</button>
+        <button class="settings-toggle" id="settingsToggle" type="button" aria-expanded="false">Settings</button>
+      </nav>
+    </header>
+    <dialog class="login-dialog" id="loginDialog" aria-labelledby="loginTitle">
+      <div class="login-header">
+        <h2 id="loginTitle">Login</h2>
+        <button class="login-close" id="loginClose" type="button" aria-label="Close login">×</button>
+      </div>
+      <p class="login-notice">This demo form is not connected to an account service. Your details will not be sent or saved.</p>
+      <form id="loginForm">
+        <label for="loginEmail">Email</label>
+        <input id="loginEmail" name="email" type="email" autocomplete="username" required />
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" name="password" type="password" autocomplete="current-password" required />
+        <button class="btn" type="submit">Log in</button>
+        <p class="login-status" id="loginStatus" role="status" aria-live="polite"></p>
+      </form>
+    </dialog>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content container">
+          <h1>Welcome To <span class="accent">Gaming Universe</span></h1>
+          <p>
+            Explore the world’s most popular games, discover epic adventures, and stay up to
+            date with the latest gaming releases and reviews.
+          </p>
+          <a class="btn" href="gallery.html">Explore Games</a>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Popular Games</h2>
+            <p>From creative worlds to battle royale action, these games keep players coming back.</p>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <a href="https://www.minecraft.net/" target="_blank" rel="noopener noreferrer">
+                <img src="../../OIP%20(1).webp" alt="Minecraft" />
+              </a>
+              <div class="card-body">
+                <h3>Minecraft</h3>
+                <p>Build, survive and create amazing worlds with limitless possibilities.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <a href="https://www.fortnite.com/" target="_blank" rel="noopener noreferrer">
+                <img src="../../fortnite-blitz-royale-1920x1080-9946411a3a9f.jpg" alt="Fortnite" />
+              </a>
+              <div class="card-body">
+                <h3>Fortnite</h3>
+                <p>Battle royale excitement, live events and competitive tournaments.</p>
+              </div>
+            </article>
+
+            <article class="card">
+              <a href="https://www.ubisoft.com/en-us/game/the-crew/motorfest" target="_blank" rel="noopener noreferrer">
+                <img src="../../wallpapersden.com_the-crew-motorfest-hd-gaming_1920x1080.jpg" alt="The Crew Motorfest" />
+              </a>
+              <div class="card-body">
+                <h3>The Crew Motorfest</h3>
+                <p>High-speed racing through a vibrant island world.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Gaming Gallery</h2>
+            <p>See the energy, creativity, and excitement behind the world of gaming.</p>
+          </div>
+
+          <div class="grid">
+            <article class="card gallery-card">
+              <a href="https://www.fortnite.com/" target="_blank" rel="noopener noreferrer">
+                <img src="../../fortnite-blitz-royale-1920x1080-9946411a3a9f.jpg" alt="Fortnite battle royale" />
+              </a>
+              <div class="card-body">
+                <h3>Fortnite</h3>
+                <p>Competitive play, elite reflexes and unforgettable moments.</p>
+              </div>
+            </article>
+
+            <article class="card gallery-card">
+              <a href="https://forza.net/horizon" target="_blank" rel="noopener noreferrer">
+                <img src="../../OIP.webp" alt="Forza Horizon 6 racing" />
+              </a>
+              <div class="card-body">
+                <h3>Forza Horizon</h3>
+                <p>Fast cars, open roads and immersive racing experiences.</p>
+              </div>
+            </article>
+
+            <article class="card gallery-card">
+              <a href="https://www.counter-strike.net/cs2" target="_blank" rel="noopener noreferrer">
+                <img src="../../OIP%20(2).webp" alt="Counter-Strike 2" />
+              </a>
+              <div class="card-body">
+                <h3>Counter-Strike 2</h3>
+                <p>Team-based tactical action that rewards precision and teamwork.</p>
+              </div>
+            </article>
+
+            <article class="card gallery-card">
+              <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener noreferrer">
+                <img src="https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&amp;imdensity=1&amp;imwidth=900" alt="Grand Theft Auto VI official artwork" />
+              </a>
+              <div class="card-body">
+                <h3>Grand Theft Auto VI</h3>
+                <p>Massive cities, deep stories and endless exploration.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Latest News</h2>
+            <p>Stay in the loop with game announcements, updates and industry highlights.</p>
+          </div>
+
+          <div class="news-list">
+            <article class="news-item">
+              <span class="meta">Announcements</span>
+              <h3>New game releases announced for 2026</h3>
+              <p>Major titles are set to hit the market with next-gen graphics, richer worlds and fresh gameplay systems.</p>
+            </article>
+
+            <article class="news-item">
+              <span class="meta">Updates</span>
+              <h3>Fortnite receives a major graphics update</h3>
+              <p>Players can expect smoother visuals, performance tweaks and a more polished battle experience.</p>
+            </article>
+
+            <article class="news-item">
+              <span class="meta">Expansions</span>
+              <h3>Minecraft welcomes a new expansion pack</h3>
+              <p>New biomes, creatures and building tools are coming to expand your survival adventures.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="feature-banner">
+            <div class="section-heading">
+              <h2>Play, Watch, Connect</h2>
+              <p>Whether you are a competitive gamer, casual player or content creator, Gaming Universe keeps you inspired.</p>
+            </div>
+            <div class="stats-grid">
+              <div class="stat">
+                <h3>35K+</h3>
+                <p>Players connected</p>
+              </div>
+              <div class="stat">
+                <h3>120+</h3>
+                <p>Game reviews</p>
+              </div>
+              <div class="stat">
+                <h3>24/7</h3>
+                <p>Community updates</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <div>
+          <div class="logo">GamingUniverse</div>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <p>© <span id="year"></span> Gaming Universe. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <aside class="settings-panel" id="settingsPanel" aria-hidden="true">
+      <div class="settings-header">
+        <h3>Website Settings</h3>
+        <button class="settings-close" id="settingsClose" type="button" aria-label="Close settings">Close</button>
+      </div>
+
+      <div class="settings-form">
+        <div class="setting-row">
+          <label for="themeSelect">Theme</label>
+          <select id="themeSelect">
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <label for="accentSelect">Accent</label>
+          <select id="accentSelect">
+            <option value="cyan">Cyan</option>
+            <option value="purple">Purple</option>
+            <option value="green">Green</option>
+            <option value="orange">Orange</option>
+          </select>
+        </div>
+
+        <div class="setting-row">
+          <label for="fontSizeRange">Text size</label>
+          <input id="fontSizeRange" type="range" min="0.9" max="1.2" step="0.05" value="1" />
+        </div>
+
+        <div class="setting-row toggle-row">
+          <label for="motionToggle">Reduce motion</label>
+          <input id="motionToggle" type="checkbox" />
+        </div>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
+  </body>
+</html>
