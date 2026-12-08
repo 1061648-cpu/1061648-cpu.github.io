@@ -18,7 +18,7 @@
   --accent-soft: rgba(0, 229, 255, 0.12);
   --feature-bg: #111b2b;
   --background-overlay: rgba(7, 11, 20, 0.68);
-  --background-art: url('../../website-background.gif');
+  --background-art: url('website-background.gif');
   --shadow: rgba(0, 0, 0, 0.35);
   --font-scale: 1;
 }

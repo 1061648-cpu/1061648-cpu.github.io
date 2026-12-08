@@ -12,6 +12,8 @@ document.addEventListener('DOMContentLoaded', function () {
   const loginClose = document.getElementById('loginClose');
   const loginForm = document.getElementById('loginForm');
   const loginStatus = document.getElementById('loginStatus');
+  const contactForm = document.getElementById('contactForm');
+  const contactStatus = document.getElementById('contactStatus');
 
   if (loginOpen && loginDialog) {
     loginOpen.addEventListener('click', function () {
@@ -30,6 +32,24 @@ document.addEventListener('DOMContentLoaded', function () {
       event.preventDefault();
       loginStatus.textContent = 'Login is unavailable because this demo has no authentication service.';
       loginForm.reset();
+    });
+  }
+
+  if (contactForm && contactStatus) {
+    contactForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const formData = new FormData(contactForm);
+      const subject = 'Gaming Universe website enquiry';
+      const body = [
+        'Name: ' + formData.get('name'),
+        'Email: ' + formData.get('email'),
+        '',
+        'Message:',
+        formData.get('message')
+      ].join('\n');
+
+      contactStatus.textContent = 'Your email app should open. Review the message and send it there.';
+      window.location.href = 'mailto:hello@gaminguniverse.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     });
   }
 
@@ -277,7 +297,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   document.querySelectorAll('form').forEach(function (form) {
-    if (form === searchForm || form === loginForm) return;
+    if (form === searchForm || form === loginForm || form === contactForm) return;
 
     form.addEventListener('submit', function (event) {
       event.preventDefault();

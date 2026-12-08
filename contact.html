@@ -59,11 +59,12 @@
 
           <div class="contact-wrap">
             <div class="form-box">
-              <form>
-                <input type="text" placeholder="Full Name" aria-label="Full Name" />
-                <input type="email" placeholder="Email Address" aria-label="Email Address" />
-                <textarea placeholder="Your Message" aria-label="Your Message"></textarea>
+              <form id="contactForm">
+                <input type="text" name="name" placeholder="Full Name" aria-label="Full Name" required />
+                <input type="email" name="email" placeholder="Email Address" aria-label="Email Address" required />
+                <textarea name="message" placeholder="Your Message" aria-label="Your Message" required></textarea>
                 <button class="btn" type="submit">Send Message</button>
+                <p id="contactStatus" role="status" aria-live="polite"></p>
               </form>
             </div>
 
@@ -71,7 +72,7 @@
               <h3>Reach Out</h3>
               <p>Connect with our gaming community and get support, updates, or collaboration opportunities.</p>
               <ul>
-                <li>Email: hello@gaminguniverse.com</li>
+                <li>Email: <a href="mailto:hello@gaminguniverse.com">hello@gaminguniverse.com</a></li>
                 <li>Phone: +44 20 5555 1234</li>
                 <li>Location: London, UK</li>
               </ul>
